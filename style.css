@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+}
+
+/* HERO */
+.hero {
+  background: #222f3e;
+  color: #ffffff;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  text-align: center;
+}
+
+/* SECTIONS */
+section {
+  padding: 36px 0;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* GALLERY */
+img {
+  display: inline-block;
+  max-width: 48%;
+}
+
+/* INFO SECTION */
+.info {
+  background: #c8d6e5;
+}
+
+/* LINKS */
+a {
+  color: #ee5253;
+}
